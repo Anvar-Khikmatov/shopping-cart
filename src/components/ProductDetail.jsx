@@ -106,11 +106,11 @@ function ProductDetail() {
             <p className='text-gray-500 text-sm lg:text-base'> {product.description} </p>
             <p className='text-lg lg:text-2xl font-semibold'> {product.price}$ </p>
             <div className='flex h-8 gap-4'>
-                <button onClick={decreaseOrder} className='h-full w-8 cursor-pointer text-white bg-black transition-[background-color,color,translate] duration-300 ease-in-out hover:bg-amber-500 hover:text-black hover:-translate-y-0.5'>-</button>
+                <button onClick={decreaseOrder} className='h-full w-8 cursor-pointer rounded-sm text-white bg-black transition-[background-color,color,translate] duration-300 ease-in-out hover:bg-amber-500 hover:text-black hover:-translate-y-0.5'>-</button>
                 <div className='h-full flex justify-center items-center font-semibold text-lg lg:text-2xl'> {quantity} </div>
-                <button onClick={increaseOrder} className='h-full w-8 cursor-pointer text-white bg-black transition-[background-color,color,translate] duration-300 ease-in-out hover:bg-amber-500 hover:text-black hover:-translate-y-0.5'>+</button>
+                <button onClick={increaseOrder} className='h-full w-8 cursor-pointer rounded-sm text-white bg-black transition-[background-color,color,translate] duration-300 ease-in-out hover:bg-amber-500 hover:text-black hover:-translate-y-0.5'>+</button>
             </div>
-            <button onClick={handleAddOrder} className='w-27.5 h-8 cursor-pointer bg-black text-white transition-[background-color,color,translate] duration-300 ease-in-out hover:bg-amber-500 hover:text-black hover:-translate-y-0.5'>Add</button>
+            <button onClick={handleAddOrder} className='w-27.5 h-8 cursor-pointer rounded-sm bg-black text-white transition-[background-color,color,translate] duration-300 ease-in-out hover:bg-amber-500 hover:text-black hover:-translate-y-0.5'>Add</button>
           </div>
         </div>
         
