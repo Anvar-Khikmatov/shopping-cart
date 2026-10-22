@@ -1,28 +1,46 @@
 import { Link } from 'react-router';
 import { useCart } from '../CartContext'
 import { HiMiniShoppingBag } from "react-icons/hi2";
+import { TiDeleteOutline } from "react-icons/ti";
+
 
 
 function Cart() {
 
   const { orderCount, storeOrderId, setStoreOrderId, setOrderCount } = useCart()
+ 
+  
 
   return (
-    <section className="bg-amber-200 max-w-200 mx-auto flex flex-col justify-center items-center py-12  ">
+    <section className="bg-amber-200 w-80 md:max-w-150 lg:max-w-260 mx-auto flex flex-col py-8 md:py-12 gap-2 ">
       
         {orderCount 
           ? <>
-            <h1 className=''>Your Cart</h1>
-            <div className='flex flex-row'>
+            <h1 className='text-xl md:text-3xl font-semibold font-(family-name:--font-heading)'>Your Cart</h1>
 
-              <div className='flex flex-col gap-4'>
+            <div className='flex flex-col md:flex-row bg-amber-100 gap-6'>
+
+              <div className='flex flex-col md:flex-4 gap-4 text-sm'>
                 {storeOrderId.map((item) => (
-                  <div key={item} className='h-50 w-50 gap-4 flex flex-row bg-amber-500'></div>
+                  <div key={item.id} className='h-30 md:h-50  gap-3 flex flex-row bg-black rounded-sm p-4'>
+                    <img src={item.images[0]} alt={item.description} className='bg-white rounded-sm'/>
+                    <div className='flex flex-col justify-center gap-2 text-white'>
+                      <h3 className='font-(family-name:--font-heading)'>{item.title}</h3>
+                      <span className='font-(family-name:--font-heading)'> {item.price}$ </span>
+                      <div>
+                        <button>-</button>
+                        <span>quantity</span>
+                        <button>+</button>
+                      </div>
+                    </div>
+                    <button className='w-fit self-center ml-auto text-white'><TiDeleteOutline className='text-amber-500' size={24}/></button>
+                  </div>
                 ))}
-                <div>clear cart</div>  
+                <div className='bg-green-300 w-fit'>clear cart</div>  
               </div>
 
-              <div>Summary</div>  
+              <div className='bg-red-500 h-35 md:h-60 md:flex-2'>Summary</div>  
+
             </div>
           </>
             

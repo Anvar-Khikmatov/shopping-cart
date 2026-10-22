@@ -13,6 +13,9 @@ function ProductDetail() {
   const infoRef = useRef(null)
   const imgCarouselClass = "h-23 w-23 lg:h-27 lg:w-27 cursor-pointer bg-black/8  rounded transition-all duration-300  border hover:border-amber-500"
 
+ 
+  
+
   useEffect(() => {
     async function fetchProduct() {
       try {
@@ -55,8 +58,8 @@ function ProductDetail() {
   }
 
   const handleStoreId = () => {
-    const alreadyOrdered =  storeOrderId.some(item => item == id)   
-    if(!alreadyOrdered) setStoreOrderId(prev => [...prev, id])
+    const alreadyOrdered =  storeOrderId.some(item => item.id == product.id)   
+    if(!alreadyOrdered) setStoreOrderId(prev => [...prev, product])
   }
 
   const handleAddOrder = () => {
