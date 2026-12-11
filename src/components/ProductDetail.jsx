@@ -8,7 +8,7 @@ function ProductDetail() {
   const [product, setProduct] = useState(null)
   const [currentImg, setCurrentImg] = useState(null)
   const [quantity, setQuantity] = useState(1)
-  const { storeOrderId, setStoreOrderId, setOrderCount } = useCart()
+  const { storeOrderId, setStoreOrderId, changeQty } = useCart()
   const { id } = useParams()
   const infoRef = useRef(null)
   const imgCarouselClass = "h-23 w-23 lg:h-27 lg:w-27 cursor-pointer bg-black/8  rounded transition-all duration-300  border hover:border-amber-500"
@@ -52,20 +52,17 @@ function ProductDetail() {
   const increaseOrder = () => {
     setQuantity(prev => prev + 1)
   }
-  
-  const addOrder = () => {
-    setOrderCount(prev => prev + quantity)
-  }
-
-  const handleStoreId = () => {
-    const alreadyOrdered =  storeOrderId.some(item => item.id == product.id)   
-    if(!alreadyOrdered) setStoreOrderId(prev => [...prev, product])
-  }
 
   const handleAddOrder = () => {
-    addOrder()
-    handleStoreId()
+  const alreadyOrdered = storeOrderId.some(item => item.id === product.id)
+
+  if (alreadyOrdered) {
+    changeQty(product.id, quantity)
+    } else {
+    setStoreOrderId(prev => [...prev, { ...product, selectedQty: quantity }])
+    }
   }
+
 
   return (
     <section className='flex justify-center items-center py-12 xl:py-16 px-(--section-mobile-px) xl:px-(--section-content-px)'>
@@ -124,3 +121,4 @@ function ProductDetail() {
 }
 
 export default ProductDetail
+

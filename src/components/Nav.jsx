@@ -1,12 +1,14 @@
 import { Link } from "react-router"
 import { FaOpencart } from "react-icons/fa";
 import { useCart } from '../CartContext'
-import { useState } from "react";
+
 
 function Nav() {
 
   
-  const { orderCount } = useCart()
+
+  const { totalItems } = useCart()
+  
 
   return ( 
     <>
@@ -18,7 +20,7 @@ function Nav() {
             <span className="absolute right-6 lg:right-11 top-1/2 -translate-y-1/2 text-lg lg:text-3xl cursor-pointer  ">
               <button className="relative cursor-pointer"> 
                 <FaOpencart /> 
-                {orderCount <= 0 ? null : <span className="absolute flex items-center justify-center   -top-1 -right-1 lg:-right-2 h-3 w-3 lg:h-5 lg:w-5  rounded-full bg-black text-white text-[0.55rem] lg:text-sm"> {orderCount} </span>} 
+                {totalItems <= 0 ? null : <span className="absolute flex items-center justify-center   -top-1 -right-1 lg:-right-2 h-3 w-3 lg:h-5 lg:w-5  rounded-full bg-black text-white text-[0.55rem] lg:text-sm"> {totalItems} </span>} 
               </button>
             </span>
           </Link>
