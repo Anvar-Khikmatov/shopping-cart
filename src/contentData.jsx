@@ -7,6 +7,10 @@ import { IoDiamondOutline } from "react-icons/io5";
 import { BsSunglasses } from "react-icons/bs";
 import { SiCodemagic } from "react-icons/si";
 import { TbClover } from "react-icons/tb";
+import { TbShoppingBag } from "react-icons/tb";
+import { TbRuler2 } from "react-icons/tb";
+import { TbTag } from "react-icons/tb";
+
 
 
 
@@ -78,5 +82,28 @@ export const whySectionContent = {
       description: "Lightweight designs created for effortless everyday wear without compromising on style."
     }, 
 
+  ]
+}
+
+
+export const aboutWhyContent = {
+  subheading: "HOW WE WORK",
+  heading: "Built around three simple ideas.",
+  descriptionBox: [
+    {
+      icon: <TbTag />,
+      title: "Fair pricing",
+      description: "Clear prices with no hidden extras at checkout."
+    },
+    {
+      icon: <TbRuler2 />,
+      title: "Easy fit",
+      description: "Light frames in shapes chosen to suit many faces."
+    },
+    {
+      icon: <TbShoppingBag />,
+      title: "Simple shopping",
+      description: "Browse the collection, pick a quantity, and check out in a few clicks."
+    },
   ]
 }

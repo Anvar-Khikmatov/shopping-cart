@@ -30,6 +30,7 @@ function Nav() {
         <Link className="transition-colors duration-200 ease-in-out hover:text-amber-500" to="/home">HOME</Link>
         <Link className="transition-colors duration-200 ease-in-out hover:text-amber-500" to="/collection">COLLECTION</Link>
         <Link className="transition-colors duration-200 ease-in-out hover:text-amber-500" to="/cart">CART</Link>
+        <Link className="transition-colors duration-200 ease-in-out hover:text-amber-500" to="/about">ABOUT</Link>
       </nav>
     </>
   )

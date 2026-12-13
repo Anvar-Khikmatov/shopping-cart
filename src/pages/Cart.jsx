@@ -2,7 +2,6 @@ import { Link } from 'react-router';
 import { useCart } from '../CartContext'
 import { HiMiniShoppingBag } from "react-icons/hi2";
 import { TiDeleteOutline } from "react-icons/ti";
-// import { FiPlus, FiMinus } from 'react-icons/fi'
 import { BsPlus } from "react-icons/bs";
 import { HiMiniMinusSmall } from "react-icons/hi2";
 
@@ -91,7 +90,7 @@ function Cart() {
                 to='/collection' 
                 className='w-fit h-fit px-3 py-2 text-sm cursor-pointer rounded-sm bg-black text-white transition-[background-color,color,translate] duration-300 ease-in-out hover:bg-amber-500 hover:text-black '
               >
-                Browse collection 
+                Browse the collection 
               </Link> 
 
             </div>
