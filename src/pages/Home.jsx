@@ -17,7 +17,9 @@ function Home() {
       <HeroSlider homepageContent={homepageContent} />
 
       {/* Category section */}
-      <section className='flex flex-col  py-12 xl:py-16'>
+      <section className='flex justify-center py-12 xl:py-16'>
+      <div className='w-full max-w-400'>
+
         <div className='flex flex-col  gap-2 xl:gap-4 justify-center items-center xl:pt-6 pb-6 xl:pb-14'>
           <p className='discover text-[0.6rem] xl:text-xs tracking-[0.3rem] xl:tracking-[0.5rem]'> DISCOVER</p>
           <h2 className='font-(family-name:--font-heading) text-2xl md:text-3xl xl:text-5xl'>Shop by Category</h2>
@@ -57,6 +59,7 @@ function Home() {
             </div>
           </Link>
         </div>
+      </div>  
       </section>
 
       <WhySection whySectionContent={whySectionContent} />

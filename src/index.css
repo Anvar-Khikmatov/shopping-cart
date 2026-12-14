@@ -2,20 +2,22 @@
 @import "tailwindcss";
 
 
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
 
-@theme {
-  --breakpoint-3xl: 1600px;
-}
 
+ /* @theme {
+  --breakpoint-3xl: 1600px;
+} */
 
 :root {
   --font-heading: "Cormorant Garamond", serif;
   --font-body: "Inter", sans-serif;
   --section-content-px: 4rem;
   --section-mobile-px: 1.25rem;
+ 
 }
 
 html {

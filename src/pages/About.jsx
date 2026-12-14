@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom"
 import WhySection from '../components/WhySection.jsx'
 import { aboutWhyContent } from '../contentData.jsx'
 import sg_banner from "../assets/glass_banner.webp"
@@ -30,7 +29,7 @@ function About() {
           Designed to elevate everyday moments.
         </h2>
 
-        <div className="text-base lg:text-lg text-neutral-600 grid lg:grid-cols-2 gap-8 lg:gap-12 py-6">
+        <div className="text-base lg:text-lg text-neutral-600 grid lg:grid-cols-2 gap-10 lg:gap-26 py-6">
           <p>Velora started with a simple problem. Good sunglasses cost too much, and cheap pairs feel flimsy. We wanted frames in the middle. Clean shapes, low weight, and a price you do not think twice about.</p>
           <p>We pick each frame with three tests. The shape suits many faces. The weight stays comfortable after hours of wear. The style holds up for years. A frame failing one test stays off the shelf.</p>
         </div>

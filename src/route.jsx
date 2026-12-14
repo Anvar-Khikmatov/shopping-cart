@@ -4,7 +4,6 @@ import Collection from './pages/Collection'
 import ProductDetail from './components/ProductDetail'
 import Cart from './pages/Cart'
 import About from './pages/About'
-// import { createBrowserRouter } from 'react-router-dom'
 import { createHashRouter } from 'react-router-dom'
 
 const router = createHashRouter([

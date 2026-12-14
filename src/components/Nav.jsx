@@ -1,15 +1,21 @@
 import { Link } from "react-router"
+import { NavLink } from "react-router-dom"
 import { FaOpencart } from "react-icons/fa";
 import { useCart } from '../CartContext'
 
 
-function Nav() {
+const linkClass = ({ isActive }) =>
+  `pb-1 border-b-2 transition-colors duration-200 ease-in-out ${
+    isActive
+      ? "text-amber-500 border-amber-500"
+      : "border-transparent hover:text-amber-500"
+  }`
 
-  
+
+function Nav() {
 
   const { totalItems } = useCart()
   
-
   return ( 
     <>
       <header>
@@ -26,11 +32,11 @@ function Nav() {
           </Link>
         </div>
       </header>
-      <nav className=" h-10 lg:h-12 3xl:h-14 bg-black text-white text-xs lg:text-sm 3xl:text-base flex gap-4 2xl:gap-6 justify-center items-center  ">
-        <Link className="transition-colors duration-200 ease-in-out hover:text-amber-500" to="/home">HOME</Link>
-        <Link className="transition-colors duration-200 ease-in-out hover:text-amber-500" to="/collection">COLLECTION</Link>
-        <Link className="transition-colors duration-200 ease-in-out hover:text-amber-500" to="/cart">CART</Link>
-        <Link className="transition-colors duration-200 ease-in-out hover:text-amber-500" to="/about">ABOUT</Link>
+      <nav className=" h-10 lg:h-12 3xl:h-14 bg-black text-white text-xs lg:text-sm 3xl:text-base flex gap-4 2xl:gap-6 justify-center items-center  ">        
+        <NavLink className={linkClass} to="/home">HOME</NavLink>
+        <NavLink className={linkClass} to="/collection">COLLECTION</NavLink>
+        <NavLink className={linkClass} to="/cart">CART</NavLink>
+        <NavLink className={linkClass} to="/about">ABOUT</NavLink>
       </nav>
     </>
   )
