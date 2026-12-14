@@ -1,16 +1,71 @@
-# React + Vite
+# Velora Eyewear
+ 
+A responsive eyewear store built with React. Browse sunglasses, pick a quantity, add items to the cart, and review the order total.
+ 
+**Live demo:** [CLICK HERE](https://velora-shop-puce.vercel.app/)
+ 
+## Features
+ 
+- Product collection loaded from the DummyJSON API
+- Quantity selector on each product before adding to the cart
+- Adding the same product again raises the existing cart line
+- Plus and minus buttons in the cart change each line on its own
+- Remove one item or clear the whole cart
+- Cart badge, item count, and order total calculated from one cart array
+- Home, Collection, Cart, and About pages
+- Active link styling in the navigation bar
+- Layout adapts to mobile, tablet, and desktop, with a content max width on large screens
+ 
+## Tech Stack
+ 
+- React 19
+- Vite 8
+- Tailwind CSS v4
+- React Router (hash router)
+- React Icons
+- DummyJSON API
+ 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ 
+## Project Structure
+ 
+```
+src/
+├── assets
+├── components
+│   ├── Footer.jsx
+│   ├── HeroSlider.jsx
+│   ├── Nav.jsx
+│   ├── ProductDetail.jsx
+│   └── WhySection.jsx
+├── pages
+│   ├── About.jsx
+│   ├── Cart.jsx
+│   ├── Collection.jsx
+│   └── Home.jsx
+├── CartContext.jsx
+├── contentData.jsx
+├── index.css
+├── Layout.jsx
+├── main.jsx
+├── route.jsx
+└── ScrollToTop.jsx
+```
+ 
+## Run Locally
+ 
+```bash
+git clone https://github.com/Anvar-Khikmatov/shopping-cart.git
+cd shopping-cart
+npm install
+npm run dev
+```
+ 
+Build for production:
+ 
+```bash
+npm run build
+npm run preview
+```
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ 
